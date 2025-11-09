@@ -5,9 +5,9 @@ BlockVault is a decentralized application (dApp) that enables users to securely 
 
 ---
 
-[Presentation : ](https://docs.google.com/presentation/d/1YynS55NL7NBOA5LxTebhJOOUdlZp4-Mly-kA1CJQ1lU/edit?usp=sharing)
+[Presentation](https://docs.google.com/presentation/d/1YynS55NL7NBOA5LxTebhJOOUdlZp4-Mly-kA1CJQ1lU/edit?usp=sharing)
 
-[Report : ](https://docs.google.com/document/d/14E742mVxJ8mNcuwvEOZby_yACHXY8o0vpBU8JgEAsjo/edit?usp=sharing)
+[Report](https://docs.google.com/document/d/14E742mVxJ8mNcuwvEOZby_yACHXY8o0vpBU8JgEAsjo/edit?usp=sharing)
 
 
 ## Features
